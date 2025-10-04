@@ -1,0 +1,181 @@
+<style>
+
+  p {
+  font-family: arial;
+  margin-right: 20px;
+  font-size: 25px;
+}
+
+b {
+  color: #c4d2ff;
+  font-size: 40px;
+}
+body {
+  background: linear-gradient(to bottom,white, #a3b9ff, #536cbd, #122666);  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: linear-gradient(to bottom, #122666, #536cbd, #a3b9ff);  width: 300px;
+height: 350px;
+border-radius: 25%;
+position: relative;
+}
+
+.head {
+ background: white;
+ width: 200px;
+ height: 200px;
+ border-radius: 46%;
+ position: absolute;
+ top: 50%;
+ left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.ear {
+ background: white;
+  width: 70px;
+  height: 70px;
+  border-radius: 45%;
+  position: absolute;
+  top:20%;
+}
+
+.ear-left {
+  
+ left: 15%;
+}
+
+.ear-right {
+  
+  right: 15%;
+}
+
+.eye {
+background: #10256b;
+width: 25px;
+height: 25px;
+border-radius: 50%;
+position: absolute;
+top: 40%;
+animation: blink 2s infinite;  
+}
+
+.eye-left {
+ left: 22%;
+}
+
+.eye-right {
+ right: 22%;
+}
+
+.nose {
+background: black;
+width: 40px;
+height: 30px;
+border-radius: 50%;
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translateX(-50%);
+  z-index: 2;
+}
+
+.mouth2 {
+  background: black;
+  width: 5px;
+  height: 20px;
+  border-radius: 1px;      
+  position: absolute;
+  top: 65%;                 
+  left: 50%;
+  transform: translateX(-50%);
+    z-index: 1;
+}
+.mouth {
+  background: black;
+  width: 50px;
+  height: 8px;
+  border-radius: 10px;      
+  position: absolute;
+  top: 75%;                 
+  left: 50%;
+  transform: translateX(-50%);
+    z-index: 1;
+}
+
+.innerearL {
+  background: #c7d1f0;
+  width: 50px;
+  height: 50px;
+  border-radius: 45%;
+  position: absolute;
+  top: 1%;                 
+  left: 1%;
+}
+
+.innerearR {
+  background: #c7d1f0;
+  width: 50px;
+  height: 50px;
+  border-radius: 45%;
+  position: absolute;
+  top: 1%;                 
+  left: 74%;
+}
+
+.muzzle {
+  background: #c7d1f0;
+  width: 75px;
+  height: 70px;
+  border-radius: 45%;
+  position: absolute;
+  top: 50%;             
+  left: 31%;
+  z-index: 0;
+}
+
+
+@keyframes blink {
+  0%, 100% {
+    transform: scaleY(1);
+  }
+
+  40% {
+    transform: scaleY(0.1);
+  }
+
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+
+</style>
+
+<p>
+Hi, my name is 
+  <br/><b> Sana! </b></p>
+
+
+
+<div class="container">
+  <div class="ear ear-left"></div>
+  <div class="ear ear-right"></div>
+
+  <div class="head">
+  <div class="eye eye-left"></div>
+  <div class="eye eye-right"></div>
+  <div class="nose"></div>
+  <div class="mouth"></div>
+
+  <div class="innerearL"></div>
+  <div class="innerearR"></div>
+  <div class="muzzle"></div>
+</div>
+
